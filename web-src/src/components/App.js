@@ -121,7 +121,7 @@ export default function App ({ runtime, ims }) {
   }, [deleteUrl, ims, refresh])
 
   return (
-    <Provider theme={defaultTheme} colorScheme="light">
+    <Provider theme={defaultTheme} colorScheme="light" UNSAFE_style={{ backgroundColor: "red", minHeight: "100%" }}>
       <View padding="size-400" maxWidth="960px" marginX="auto">
         <Flex direction="column" gap="size-300">
           <Flex direction="column" gap="size-50">
